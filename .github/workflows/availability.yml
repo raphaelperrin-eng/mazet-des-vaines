@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: npm install node-ical@0.20.1 --no-save
+      - run: npm install node-ical@0.20.0 --no-save
       - run: node scripts/build-availability.mjs
         env:
           ICAL_URLS: ${{ secrets.ICAL_URLS }}
